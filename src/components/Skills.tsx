@@ -118,7 +118,7 @@ export function Skills() {
 
         <div
           ref={containerRef}
-          className="grid md:grid-cols-2 lg:grid-cols-4 gap-6"
+          className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12"
           role="list"
           aria-label="Skill categories"
         >

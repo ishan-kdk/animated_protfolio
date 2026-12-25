@@ -111,7 +111,7 @@ export function Services() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-100px' }}
           transition={{ duration: 0.8 }}
-          className="text-center max-w-3xl mx-auto mb-16"
+          className="text-center max-w-3xl mx-auto mb-12"
         >
           <span className="inline-block px-4 py-2 rounded-full glass-gold text-gold-300 text-sm font-medium mb-6">
             Services
@@ -147,7 +147,7 @@ export function Services() {
               <span>Real-time</span>
             </div>
           </div>
-          <div className="p-6 grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div className="p-6 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
             <div className="text-center">
               <div className="text-3xl md:text-4xl font-bold text-gold-400 font-mono tabular-nums">
                 {dashboardMetrics.requests.toLocaleString()}
@@ -176,7 +176,7 @@ export function Services() {
         </motion.div>
 
         {/* Service Cards */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
           {services.map((service, index) => (
             <motion.article
               key={service.title}

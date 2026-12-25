@@ -276,7 +276,7 @@ export function Certificates() {
           id={`cert-panel-${filter}`}
           role="tabpanel"
           aria-label={`${filter} certifications`}
-          className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12"
         >
           {filteredCerts.map((cert, index) => (
             <motion.article
