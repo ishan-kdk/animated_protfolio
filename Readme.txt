@@ -1,4 +1,4 @@
 animated design
-loading animation 
+loading animation  starting
 
 scroll animation
